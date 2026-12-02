@@ -21,7 +21,7 @@ A lightweight FastAPI microservice that fetches live daily suggested and prevail
 ### Health Check
 
 ```http
-GET https://eggpriceindia.vercel.app//
+GET https://eggpriceindia.vercel.app/
 ```
 ### Response
 ```json
@@ -32,7 +32,7 @@ GET https://eggpriceindia.vercel.app//
 ### Get Latest Egg Price by Place
 
 ```http
-GET https://eggpriceindia.vercel.app//pricet/{place}
+GET https://eggpriceindia.vercel.app/pricet/{place}
 ```
 ### Response
 
