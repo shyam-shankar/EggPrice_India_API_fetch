@@ -32,7 +32,7 @@ GET https://<your-deployment-url>.vercel.app/
 ### Get Latest Egg Price by Place
 
 ```http
-GET https://<your-deployment-url>.vercel.app/pricet/Namakkal
+GET https://<your-deployment-url>.vercel.app/pricet/{place}
 ```
 ### Response
 
