@@ -21,4 +21,28 @@ A lightweight FastAPI microservice that fetches live daily suggested and prevail
 ### Health Check
 
 ```http
-GET /
+GET https://<your-deployment-url>.vercel.app/
+```
+### Response
+```json
+{
+  "Status": "Live"
+}
+```
+### Get Latest Egg Price by Place
+
+```http
+GET https://<your-deployment-url>.vercel.app/pricet/Namakkal
+```
+### Response
+
+```json
+{
+  "price": "540",
+  "date": 2,
+  "month": 12,
+  "year": 2026
+}
+```
+
+
